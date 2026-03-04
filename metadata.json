@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Job DZ",
+  "description": "A production-ready mobile job application for Algeria, connecting job seekers with top employers. Features multi-language support (AR, EN, FR) and a modern UI.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
